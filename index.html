@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dharun M | Software Engineer &amp; CSE Undergraduate</title>
+  <meta name="description" content="Portfolio of Dharun M — Computer Science & Engineering undergraduate at KPRIET, Full-Stack MERN Developer, Java & Python Programmer, and Competitive Programmer (290+ DSA problems solved)." />
+  <meta property="og:title" content="Dharun M | Software Developer Portfolio" />
+  <meta property="og:description" content="Full-Stack MERN Engineer, Backend Security & IoT Systems Builder. B.E. CSE at KPRIET." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Subtle background grid -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--top" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="top">
+    <div class="container nav-container">
+      <a href="#top" class="brand" aria-label="Dharun M Home">
+        <span class="brand-mark">DM</span>
+        <span class="brand-text">Dharun M</span>
+      </a>
+
+      <nav class="nav-links" id="nav-menu" aria-label="Primary navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#achievements" class="nav-link">Achievements</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Switch color theme" title="Toggle Light / Dark Mode">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+
+        <a href="assets/Dharun_M_Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline header-resume-btn" aria-label="View Resume PDF">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+          <span class="resume-btn-label">Resume</span>
+        </a>
+
+        <button type="button" class="icon-btn mobile-menu-btn" id="mobile-menu-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Open navigation menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Seeking Software Development Internships</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="text-gradient">Dharun M</span>.
+            <span class="hero-subtitle-line">I engineer scalable web apps &amp; secure backend systems.</span>
+          </h1>
+
+          <p class="hero-description">
+            Computer Science and Engineering undergraduate at <strong>KPRIET</strong> with a strong foundation in
+            <strong>Python, Java, C, and the MERN stack</strong> in Linux (Ubuntu) environments. Solved
+            <strong>150+ problems on LeetCode</strong> and <strong>140+ on GeeksforGeeks</strong>, turning algorithmic thinking
+            into production-ready software.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore Projects</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="assets/Dharun_M_Resume.pdf" download="Dharun_M_Resume.pdf" class="btn btn-secondary">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="16" y1="13" x2="8" y2="13"></line>
+                <line x1="16" y1="17" x2="8" y2="17"></line>
+              </svg>
+              <span>Download Resume</span>
+            </a>
+            <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+          </div>
+
+          <div class="hero-socials">
+            <a href="https://github.com/Dharun481" target="_blank" rel="noopener noreferrer" class="social-chip" aria-label="GitHub Profile">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"></path>
+              </svg>
+              <span>GitHub</span>
+            </a>
+            <a href="https://www.linkedin.com/in/dharun-m-a94202416" target="_blank" rel="noopener noreferrer" class="social-chip" aria-label="LinkedIn Profile">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path>
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+            <a href="https://leetcode.com/u/Dharun02/" target="_blank" rel="noopener noreferrer" class="social-chip" aria-label="LeetCode Profile">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+              <span>LeetCode</span>
+            </a>
+            <a href="mailto:iamdharun2006@gmail.com" class="social-chip" aria-label="Send Email">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+              <span>iamdharun2006@gmail.com</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Sleek Visual Profile Card -->
+        <aside class="hero-card reveal" aria-label="Developer profile summary">
+          <div class="profile-card">
+            <div class="profile-card-header">
+              <div class="profile-identity">
+                <div class="profile-avatar" aria-hidden="true">DM</div>
+                <div class="profile-heading">
+                  <h2 class="profile-name">Dharun M</h2>
+                  <p class="profile-role">B.E. CSE &middot; KPRIET (2024–2028)</p>
+                </div>
+              </div>
+
+              <div class="profile-tabs" role="tablist" aria-label="Profile snapshots">
+                <button type="button" class="profile-tab active" role="tab" aria-selected="true" data-tab="profile">Overview</button>
+                <button type="button" class="profile-tab" role="tab" aria-selected="false" data-tab="metrics">DSA &amp; Awards</button>
+              </div>
+            </div>
+
+            <div class="profile-card-body">
+              <div class="profile-pane active" id="tab-profile" role="tabpanel">
+                <dl class="profile-rows">
+                  <div class="profile-row">
+                    <dt>Experience</dt>
+                    <dd>Prodigy InfoTech (Intern)</dd>
+                  </div>
+                  <div class="profile-row">
+                    <dt>Focus Areas</dt>
+                    <dd>MERN Full-Stack, Backend Security, IoT</dd>
+                  </div>
+                  <div class="profile-row">
+                    <dt>Environment</dt>
+                    <dd>Linux (Ubuntu) &middot; Git &middot; REST APIs</dd>
+                  </div>
+                  <div class="profile-row">
+                    <dt>Location</dt>
+                    <dd>Tiruppur / Coimbatore, India</dd>
+                  </div>
+                </dl>
+
+                <div class="profile-stack">
+                  <span class="profile-stack-label">Core Stack</span>
+                  <div class="chip-group">
+                    <span class="chip chip-accent">Java</span>
+                    <span class="chip chip-accent">Python</span>
+                    <span class="chip chip-accent">React</span>
+                    <span class="chip chip-accent">Node.js</span>
+                    <span class="chip">Spring Boot</span>
+                    <span class="chip">TypeScript</span>
+                    <span class="chip">MongoDB</span>
+                    <span class="chip">PostgreSQL</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="profile-pane" id="tab-metrics" role="tabpanel" hidden>
+                <dl class="profile-rows">
+                  <div class="profile-row">
+                    <dt>LeetCode</dt>
+                    <dd>
+                      <a href="https://leetcode.com/u/Dharun02/" target="_blank" rel="noopener noreferrer" class="profile-inline-link">150+ Problems (@Dharun02) &rarr;</a>
+                    </dd>
+                  </div>
+                  <div class="profile-row">
+                    <dt>GeeksforGeeks</dt>
+                    <dd>140+ DSA Problems Solved</dd>
+                  </div>
+                  <div class="profile-row">
+                    <dt>Puzzle Clash</dt>
+                    <dd class="profile-highlight">1st Prize (&#8377;1,500 Cash Prize)</dd>
+                  </div>
+                  <div class="profile-row">
+                    <dt>Hackathons</dt>
+                    <dd>ZEN AI &middot; Code in Chaos</dd>
+                  </div>
+                </dl>
+
+                <div class="profile-stack">
+                  <span class="profile-stack-label">Certifications</span>
+                  <div class="chip-group">
+                    <span class="chip">Python Data Science</span>
+                    <span class="chip">Power BI</span>
+                    <span class="chip">MATLAB Onramp</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="metric-strip">
+              <div class="metric-item">
+                <span class="metric-value">150+</span>
+                <span class="metric-label">LeetCode</span>
+              </div>
+              <div class="metric-item">
+                <span class="metric-value">140+</span>
+                <span class="metric-label">GFG DSA</span>
+              </div>
+              <div class="metric-item">
+                <span class="metric-value">1st</span>
+                <span class="metric-label">Puzzle Clash</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About & Education -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">01 / Background</span>
+          <h2 class="section-title">About &amp; Education</h2>
+          <p class="section-lead">Engineering discipline rooted in core computer science fundamentals, Linux workflows, and clean full-stack architecture.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="card about-card reveal">
+            <h3>Engineering Mindset</h3>
+            <p>
+              I am a Computer Science and Engineering undergraduate at <strong>KPR Institute of Engineering and Technology (KPRIET)</strong>,
+              building a strong foundation in <strong>Python, C, Java, Data Structures &amp; Algorithms</strong>, and <strong>Linux (Ubuntu)</strong> development environments.
+            </p>
+            <p>
+              Whether hardening Express/MongoDB APIs with HTTP-only JWT cookies or bridging RFID/GPS hardware with mobile safety alerts,
+              I focus on writing reliable, maintainable, and security-conscious code.
+            </p>
+
+            <div class="info-pills">
+              <div class="info-pill">
+                <span class="info-pill-label">Base</span>
+                <span class="info-pill-value">Tiruppur &amp; Coimbatore, India</span>
+              </div>
+              <div class="info-pill">
+                <span class="info-pill-label">Languages</span>
+                <span class="info-pill-value">English &middot; Tamil (Native) &middot; German (Basics)</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card education-card reveal">
+            <h3>Academic Timeline</h3>
+            <ol class="timeline">
+              <li class="timeline-item">
+                <div class="timeline-marker" aria-hidden="true"></div>
+                <div class="timeline-content">
+                  <div class="timeline-top">
+                    <h4>KPR Institute of Engineering and Technology (KPRIET)</h4>
+                    <span class="timeline-date">Sep 2024 – May 2028</span>
+                  </div>
+                  <p class="timeline-role">Bachelor of Engineering (B.E.) in Computer Science and Engineering</p>
+                  <p class="timeline-meta">Coimbatore, India</p>
+                </div>
+              </li>
+
+              <li class="timeline-item">
+                <div class="timeline-marker" aria-hidden="true"></div>
+                <div class="timeline-content">
+                  <div class="timeline-top">
+                    <h4>Thirumurugan Matriculation Higher Secondary School</h4>
+                    <span class="timeline-date">March 2024</span>
+                  </div>
+                  <p class="timeline-role">Higher Secondary (12th) – State Board</p>
+                  <p class="timeline-meta">Tiruppur, India</p>
+                </div>
+              </li>
+
+              <li class="timeline-item">
+                <div class="timeline-marker" aria-hidden="true"></div>
+                <div class="timeline-content">
+                  <div class="timeline-top">
+                    <h4>Thirumurugan Matriculation Higher Secondary School</h4>
+                    <span class="timeline-date">May 2022</span>
+                  </div>
+                  <p class="timeline-role">Secondary (10th) – State Board</p>
+                  <p class="timeline-meta">Tiruppur, India</p>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="section section-alt" id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">02 / Industry Experience</span>
+          <h2 class="section-title">Internships &amp; Practice</h2>
+          <p class="section-lead">Hands-on software engineering focused on full-stack MERN delivery and backend security hardening.</p>
+        </div>
+
+        <article class="card experience-card reveal">
+          <div class="experience-header">
+            <div>
+              <div class="experience-badge">Internship</div>
+              <h3 class="experience-role">Junior Software Developer (Intern)</h3>
+              <p class="experience-company">Prodigy InfoTech</p>
+            </div>
+            <span class="duration-badge">1 Month</span>
+          </div>
+
+          <div class="experience-body">
+            <p class="experience-project">
+              <strong>Core Project:</strong> EmployeeHub &ndash; Secure Employee Management System
+            </p>
+            <p>
+              Gained practical experience in MERN full-stack engineering, secure session management, interactive data visualization,
+              and backend API hardening with production-grade validation and security headers.
+            </p>
+
+            <div class="chip-group" aria-label="Technologies learned">
+              <span class="chip">MongoDB</span>
+              <span class="chip">Mongoose</span>
+              <span class="chip">Express.js</span>
+              <span class="chip">React</span>
+              <span class="chip">Node.js</span>
+              <span class="chip">Recharts</span>
+              <span class="chip">Helmet</span>
+              <span class="chip">Express-Validator</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">03 / Selected Work</span>
+          <h2 class="section-title">Featured Projects</h2>
+          <p class="section-lead">End-to-end systems spanning hardened full-stack web platforms and real-time IoT safety hardware.</p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: EmployeeHub -->
+          <article class="card project-card reveal">
+            <div class="project-top">
+              <div class="project-meta">
+                <span class="project-index">01</span>
+                <span class="project-category">Full-Stack &amp; Security</span>
+              </div>
+              <span class="project-date">July 2026</span>
+            </div>
+
+            <h3 class="project-title">EmployeeHub &ndash; Secure Employee Management System</h3>
+
+            <p class="project-summary">
+              A security-hardened MERN admin platform engineered for workforce analytics, high-speed record operations, and complete auditability.
+            </p>
+
+            <ul class="project-bullets">
+              <li>Developed a responsive MERN admin dashboard featuring Recharts analytics, server-side search/filter/sort/pagination, CSV export, light/dark themes, and an audit log.</li>
+              <li>Hardened backend security with HTTP-only JWT session cookies, <code>bcryptjs</code> password hashing, Helmet security headers, rate limiting, strict CORS, and Mongoose schema validation.</li>
+            </ul>
+
+            <div class="chip-group">
+              <span class="chip">MongoDB</span>
+              <span class="chip">Express.js</span>
+              <span class="chip">React</span>
+              <span class="chip">Node.js</span>
+              <span class="chip">Mongoose</span>
+              <span class="chip">Recharts</span>
+              <span class="chip">JWT</span>
+              <span class="chip">Helmet</span>
+              <span class="chip">REST APIs</span>
+            </div>
+
+            <div class="project-actions">
+              <button type="button" class="btn btn-sm btn-secondary project-detail-btn" data-project="employeehub">
+                <span>Architecture &amp; Security Specs</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"></path>
+                </svg>
+              </button>
+              <a href="https://github.com/Dharun481" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-ghost">
+                <span>GitHub</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7M7 7h10v10"></path>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 2: Safe Tag -->
+          <article class="card project-card reveal">
+            <div class="project-top">
+              <div class="project-meta">
+                <span class="project-index">02</span>
+                <span class="project-category">IoT &amp; Real-Time Alerting</span>
+              </div>
+              <span class="project-date">February 2026</span>
+            </div>
+
+            <h3 class="project-title">Safe Tag &ndash; IoT Safety &amp; Alert System</h3>
+
+            <p class="project-summary">
+              Hardware-integrated safety solution combining RFID identification and GPS telemetry with instant mobile community alerting.
+            </p>
+
+            <ul class="project-bullets">
+              <li>Built an IoT-based safety system utilizing RFID and GPS tracking to monitor school IDs and detect unusual activity.</li>
+              <li>Integrated a mobile alert platform to support real-time crime reporting and instant community safety notifications.</li>
+            </ul>
+
+            <div class="chip-group">
+              <span class="chip">IoT</span>
+              <span class="chip">RFID</span>
+              <span class="chip">GPS Tracking</span>
+              <span class="chip">Mobile Alert Integration</span>
+            </div>
+
+            <div class="project-actions">
+              <button type="button" class="btn btn-sm btn-secondary project-detail-btn" data-project="safetag">
+                <span>System Workflow</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"></path>
+                </svg>
+              </button>
+              <a href="https://github.com/Dharun481" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-ghost">
+                <span>GitHub</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7M7 7h10v10"></path>
+                </svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-header section-header-row reveal">
+          <div>
+            <span class="section-eyebrow">04 / Capabilities</span>
+            <h2 class="section-title">Technical Skills</h2>
+            <p class="section-lead">Polyglot foundation across backend microservices, modern frontend frameworks, databases, and IoT tooling.</p>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filter skills by category">
+            <button type="button" class="filter-btn active" data-filter="all">All</button>
+            <button type="button" class="filter-btn" data-filter="languages">Languages</button>
+            <button type="button" class="filter-btn" data-filter="frameworks">Frameworks &amp; Web</button>
+            <button type="button" class="filter-btn" data-filter="databases">Databases &amp; Security</button>
+            <button type="button" class="filter-btn" data-filter="tools">Tools &amp; Domains</button>
+          </div>
+        </div>
+
+        <div class="skills-grid">
+          <div class="card skill-card reveal" data-category="languages">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">&lt;/&gt;</span>
+              <h3>Programming Languages</h3>
+            </div>
+            <div class="chip-group">
+              <span class="chip chip-accent">Java</span>
+              <span class="chip chip-accent">Python</span>
+              <span class="chip chip-accent">JavaScript</span>
+              <span class="chip">TypeScript</span>
+              <span class="chip">C</span>
+              <span class="chip">XML</span>
+              <span class="chip">PHP</span>
+            </div>
+          </div>
+
+          <div class="card skill-card reveal" data-category="frameworks">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">{}</span>
+              <h3>Frameworks &amp; Web</h3>
+            </div>
+            <div class="chip-group">
+              <span class="chip chip-accent">Spring Boot</span>
+              <span class="chip chip-accent">React</span>
+              <span class="chip">Angular</span>
+              <span class="chip chip-accent">Node.js</span>
+              <span class="chip chip-accent">Express.js</span>
+              <span class="chip">HTML5</span>
+              <span class="chip">CSS3</span>
+              <span class="chip">RESTful Microservices</span>
+            </div>
+          </div>
+
+          <div class="card skill-card reveal" data-category="databases">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">#</span>
+              <h3>Databases &amp; Security</h3>
+            </div>
+            <div class="chip-group">
+              <span class="chip chip-accent">PostgreSQL</span>
+              <span class="chip">MySQL</span>
+              <span class="chip chip-accent">MongoDB</span>
+              <span class="chip chip-accent">JWT Authentication</span>
+            </div>
+          </div>
+
+          <div class="card skill-card reveal" data-category="tools">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">~</span>
+              <h3>Tools &amp; Domains</h3>
+            </div>
+            <div class="chip-group">
+              <span class="chip">Git</span>
+              <span class="chip">GitHub</span>
+              <span class="chip">Maven</span>
+              <span class="chip">Vite</span>
+              <span class="chip">Power BI</span>
+              <span class="chip">VS Code</span>
+              <span class="chip">Jupyter Notebook</span>
+              <span class="chip chip-accent">IoT (RFID, GPS)</span>
+              <span class="chip">Linux (Ubuntu)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Achievements & Certifications -->
+    <section class="section" id="achievements">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">05 / Recognition</span>
+          <h2 class="section-title">Achievements &amp; Certifications</h2>
+          <p class="section-lead">Consistent problem-solving practice, technical competition wins, and verified upskilling.</p>
+        </div>
+
+        <div class="achievements-grid">
+          <article class="card achievement-card reveal">
+            <div class="achievement-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+            </div>
+            <h3>Competitive Programming</h3>
+            <p class="achievement-highlight">290+ DSA Problems Solved</p>
+            <p class="achievement-desc">
+              Solved <strong>150+ problems on LeetCode</strong> and <strong>140+ problems on GeeksforGeeks</strong>,
+              building strong proficiency in algorithms, complexity analysis, and structured debugging.
+            </p>
+            <a href="https://leetcode.com/u/Dharun02/" target="_blank" rel="noopener noreferrer" class="text-link">View LeetCode Profile &rarr;</a>
+          </article>
+
+          <article class="card achievement-card reveal">
+            <div class="achievement-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path>
+                <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path>
+                <path d="M4 22h16"></path>
+                <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"></path>
+                <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"></path>
+                <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"></path>
+              </svg>
+            </div>
+            <h3>Competitions &amp; Hackathons</h3>
+            <p class="achievement-highlight">1st Prize &mdash; Puzzle Clash (&#8377;1,500 Cash Prize)</p>
+            <p class="achievement-desc">
+              Won 1st place in the technical Puzzle Clash competition. Actively participated in
+              <strong>ZEN AI (Hackathon)</strong> and <strong>Code in Chaos (Technical)</strong>.
+            </p>
+          </article>
+
+          <article class="card achievement-card reveal">
+            <div class="achievement-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="8" r="6"></circle>
+                <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
+              </svg>
+            </div>
+            <h3>Certifications</h3>
+            <ul class="cert-list">
+              <li>Python Libraries for Data Science</li>
+              <li>Power BI for Beginners</li>
+              <li>MathWorks &ndash; MATLAB Onramp</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">06 / Get In Touch</span>
+          <h2 class="section-title">Let's Connect</h2>
+          <p class="section-lead">Open to Software Development internships, collaborative engineering projects, and technical roles.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="card contact-info-card reveal">
+            <h3>Direct Channels</h3>
+            <p class="contact-intro">
+              Reach out directly via email or phone, or explore my code repositories and competitive programming profiles.
+            </p>
+
+            <div class="contact-items">
+              <div class="contact-item">
+                <span class="contact-label">Email</span>
+                <div class="contact-value-row">
+                  <a href="mailto:iamdharun2006@gmail.com">iamdharun2006@gmail.com</a>
+                  <button type="button" class="copy-btn" data-copy="iamdharun2006@gmail.com" aria-label="Copy email address">Copy</button>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-label">Phone</span>
+                <div class="contact-value-row">
+                  <a href="tel:+919342373392">+91 9342373392</a>
+                  <button type="button" class="copy-btn" data-copy="+91 9342373392" aria-label="Copy phone number">Copy</button>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-label">Location</span>
+                <span class="contact-plain">Tiruppur, Tamil Nadu, India</span>
+              </div>
+            </div>
+
+            <div class="contact-links-row">
+              <a href="https://www.linkedin.com/in/dharun-m-a94202416" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">LinkedIn</a>
+              <a href="https://github.com/Dharun481" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">GitHub</a>
+              <a href="https://leetcode.com/u/Dharun02/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">LeetCode</a>
+            </div>
+          </div>
+
+          <form class="card contact-form reveal" id="contact-form" novalidate>
+            <h3>Quick Message</h3>
+            <p class="form-hint">Compose a message and launch it directly in your email client.</p>
+
+            <div class="form-group">
+              <label for="sender-name">Your Name</label>
+              <input type="text" id="sender-name" name="name" placeholder="e.g., Recruiter / Engineering Lead" required />
+            </div>
+
+            <div class="form-group">
+              <label for="sender-subject">Subject</label>
+              <input type="text" id="sender-subject" name="subject" placeholder="Software Engineering Internship Opportunity" required />
+            </div>
+
+            <div class="form-group">
+              <label for="sender-message">Message</label>
+              <textarea id="sender-message" name="message" rows="4" placeholder="Share role details, project scope, or interview availability..." required></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">Send via Email App</button>
+              <button type="button" class="btn btn-secondary" id="copy-message-btn">Copy Message</button>
+              <span class="form-status" id="form-status" role="status" aria-live="polite"></span>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">&copy; <span id="current-year">2026</span> Dharun M. Crafted with clean HTML, CSS &amp; JavaScript.</p>
+      <div class="footer-links">
+        <a href="#top">Back to top &uarr;</a>
+        <a href="assets/Dharun_M_Resume.pdf" target="_blank" rel="noopener noreferrer">Resume PDF</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Architecture Modal -->
+  <div class="modal-backdrop" id="project-modal" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-header">
+        <div>
+          <span class="modal-eyebrow" id="modal-eyebrow">Project Architecture</span>
+          <h3 class="modal-title" id="modal-title">Project Title</h3>
+        </div>
+        <button type="button" class="icon-btn" id="modal-close" aria-label="Close modal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+      <div class="modal-footer">
+        <a href="https://github.com/Dharun481" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">Visit GitHub Profile</a>
+        <button type="button" class="btn btn-sm btn-secondary" id="modal-close-btn">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
